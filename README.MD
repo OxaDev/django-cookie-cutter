@@ -1,4 +1,4 @@
-# Trading Game
+# Cookie Cutter : Django + Celery Worker + Celery Beat
 
 ## Installation
 
