@@ -63,4 +63,4 @@ docker compose exec app python manage.py createsuperuser
 - Pre-commit :  
   ```sh
   pre-commit install
-  ```s
+  ```
